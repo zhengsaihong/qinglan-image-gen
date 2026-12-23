@@ -1,0 +1,7 @@
+.terln-skill.json
+.DS_Store
+generated-images/
+*.png
+*.jpg
+*.jpeg
+*.webp
